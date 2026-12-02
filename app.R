@@ -448,3 +448,4 @@ server <- function(input, output, session) {
 # run app -----------------------------------------------------------------
 
 shinyApp(ui = ui, server = server)
+rsconnect::deployApp()
